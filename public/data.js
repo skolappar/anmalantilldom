@@ -61,7 +61,7 @@
       kedja: ['anmalan', 'forundersokning', 'atal', 'handling'],
       scen: 'polis' },
     { nr: 2,
-      titel: 'Nivå 2 – Från anmälan till överklagning',
+      titel: 'Nivå 2 – Från utredning till överklagning',
       fraga: 'Bygg hela kedjan i rätt ordning, från utredningen till överklagningen.',
       ankare: [],
       kedja: ['forundersokning', 'atal', 'handling', 'dom', 'overklagning'],
@@ -85,9 +85,9 @@
       'Någon har målat klotter på bilen.'
     ],
     2: [
-      'Cykeln är stulen ur cykelrummet och tjuven blev synlig på en bild.',
+      'Cykeln är stulen ur cykelrummet och tjuven syns på en bild.',
       'En elev har slagit en annan och flera såg det.',
-      'En bil har åkt på en annan bil och körde vidare.',
+      'En bil har kört på en annan bil och åkt vidare.',
       'En butik har blivit bestulen flera gånger på en vecka.',
       'Någon har hotat en elev med meddelanden på nätet.'
     ],
